@@ -39,4 +39,4 @@ I used Generative AI tools as a learning assistant throughout these projects. I 
 
 ## Link to the Project Notebooks:<br>
 
-[Click here to access my completed projects on Google Drive]((https://drive.google.com/drive/folders/1UQegnL8KP-XdFPq-G1HvcQ3H5XoLqhUP?usp=sharing))<br>
+[Click here to access my completed projects on Google Drive]((https://drive.google.com/drive/folders/1UQegnL8KP-XdFPq-G1HvcQ3H5XoLqhUP?usp=sharing))
